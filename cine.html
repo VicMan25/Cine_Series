@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<title>Cine, Series y Sabores</title>
+</head>
+
+<body>
+    <header>
+        <h1>Cine, Series y Sabores</h1>
+        <nav>
+            <ul>
+                <li><a href="celebridades.html">Celebridades</a></li>
+                <li><a href="cine.html">Cine</a></li>
+                <li><a href="serie.html">Serie</a></li>
+                <li><a href="trailers.html">Trailers</a></li>
+                <li><a href="bebidas.html">Bebidas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+	<!-- Input para seleccionar la página -->
+	<div class="pagination-control">
+		<label for="pagina">Selecciona la página:</label>
+		<input type="number" id="pagina" min="1" value="1">
+		<button id="cargarPagina">Cargar Página</button>
+	</div>
+	<h2 class="tituloSup">Mira información de todas las películas</h2>
+
+	<div class="contenedor" id="contenedor"></div>
+
+    <footer>
+        <p>&copy; 2024 VM Technology - Cine, Series y Sabores, todos los derechos reservados.</p>
+    </footer>
+
+	<script src="app.js"></script>
+</body>
+</html>
